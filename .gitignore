@@ -1,0 +1,49 @@
+# === Source repo (clone separately) ===
+hermes-agent/
+
+# === SECRETS — NEVER COMMIT ===
+.env
+auth.json
+auth.lock
+state.db
+state.db-shm
+state.db-wal
+kanban.db
+
+# === Gateway runtime state ===
+gateway.lock
+gateway.pid
+gateway_state.json
+channel_directory.json
+models_dev_cache.json
+
+# === Caches ===
+cache/
+audio_cache/
+image_cache/
+sandboxes/
+
+# === Sessions (conversation history has private data) ===
+sessions/
+
+# === Checkpoint / hooks state ===
+checkpoints/
+hooks/
+
+# === Logs ===
+logs/
+
+# === Cron state ===
+cron/jobs.db
+cron/*.lock
+
+# === Pairing state ===
+pairing/
+
+# === Memories (may contain personal context) ===
+memories/
+
+# === Misc ===
+.update_check
+.hermes_history
+SOUL.md

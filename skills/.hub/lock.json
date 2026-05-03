@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "installed": {
+    "officecli": {
+      "source": "url",
+      "identifier": "https://officecli.ai/SKILL.md",
+      "trust_level": "community",
+      "scan_verdict": "dangerous",
+      "content_hash": "sha256:ea95d07ddb93c315",
+      "install_path": "officecli",
+      "files": [
+        "SKILL.md"
+      ],
+      "metadata": {
+        "url": "https://officecli.ai/SKILL.md",
+        "awaiting_name": false
+      },
+      "installed_at": "2026-05-03T00:40:58.597635+00:00",
+      "updated_at": "2026-05-03T00:40:58.597639+00:00"
+    }
+  }
+}
